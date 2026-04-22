@@ -1,0 +1,81 @@
+### ============================
+### 链路追踪断点调试请求集合
+### 在 IDEA 中直接点击每个请求左侧的 ▶ 按钮即可发送
+### Gateway 端口: 6085
+### ============================
+
+### 1. 检查是否需要验证码（无需登录，最简单）
+### 断点: RequestValidationFilter#doFilter → BaseParameterFilter → SkyWalkingFilter
+POST http://127.0.0.1:6085/damai/user/user/captcha/check/need
+Content-Type: application/json
+no_verify: true
+
+{}
+
+### 2. 用户注册（无需登录）
+### 断点: RequestValidationFilter#doFilter → BaseParameterFilter
+POST http://127.0.0.1:6085/damai/user/user/register
+Content-Type: application/json
+no_verify: true
+
+{
+  "name": "testuser",
+  "email": "test@example.com",
+  "password": "123456",
+  "confirmPassword": "123456"
+}
+
+### 3. 用户登录（无需登录）
+### 断点: RequestValidationFilter#doFilter → BaseParameterFilter
+POST http://127.0.0.1:6085/damai/user/user/login
+Content-Type: application/json
+no_verify: true
+
+{
+  "email": "test@example.com",
+  "password": "123456",
+  "code": "0001"
+}
+
+### 4. 查询首页节目列表（无需登录，需启动 program-service）
+### 断点: RequestValidationFilter#doFilter → BaseParameterFilter → SkyWalkingFilter
+POST http://127.0.0.1:6085/damai/program/program/home/list
+Content-Type: application/json
+no_verify: true
+
+{}
+
+### 5. 查询节目分类（无需登录，需启动 program-service）
+POST http://127.0.0.1:6085/damai/program/program/category/selectByType
+Content-Type: application/json
+no_verify: true
+
+{
+  "type": 1
+}
+
+### 6. 手动指定 traceId —— 验证 Gateway 优先使用外部传入的 traceId
+### 在断点处观察 traceId 变量值是否为 my-custom-trace-12345
+POST http://127.0.0.1:6085/damai/user/user/captcha/check/need
+Content-Type: application/json
+no_verify: true
+traceId: my-custom-trace-12345
+
+{}
+
+### 7. 手动指定 traceId + gray 灰度标记
+### 观察灰度参数是否也随链路传递到下游服务
+POST http://127.0.0.1:6085/damai/user/user/captcha/check/need
+Content-Type: application/json
+no_verify: true
+traceId: gray-test-trace-99999
+gray: true
+
+{}
+
+### 8. 不带 no_verify 的请求（会触发签名校验，预期返回错误）
+### 用于对比观察 checkParameter 方法的逻辑分支
+POST http://127.0.0.1:6085/damai/user/user/captcha/check/need
+Content-Type: application/json
+
+{}

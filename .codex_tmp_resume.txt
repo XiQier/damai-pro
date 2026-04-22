@@ -1,0 +1,50 @@
+PATH: C:\Users\XiQi\Documents\Java开发_czb_zh.pdf
+PAGES: 1
+--- PAGE 1 ---
+ӧᆽџ
+(+86)132-1309-0444 | 13213090444@163.com | CSDN Ѱग़ | github.com/XiQier
+৥
+ն࿐ |ඌ |ള 2024.09ࣂ
+CET-4ğ483đCET-6ğ476ᇿ Javaཟb
+К୪ြն࿐ (211) |ӱ |࿐࿐ൖ 2020.09i2024.06
+ህြஆ଀ğ13/93ࠆ3ࣁaSIPTࢂᇷቔಃb
+ඌି৯
+• щӱე࿽ğඃ༑ JavaཌӱaJVMྏᆩ്b
+•Ԥğඃ༑ཌӱνಆasynchronizedavolatileb
+•ğඃ༑ SpringaSpring BootࢳIoCaAOPaBean ളଁᇛ௹aSpringMVCᇅb
+•թğඃ༑ MySQLaRedis෬ႄa൙ༀaRedisᇅb
+•ğࢳElasticsearchaRabbitMQb
+•ԤğࢳSpring Cloudđඃ༑ NacosࢳSentinelཋ
+ᇅaOpenFeignࠣSeataЧჰ৘b
+•ି৯ğඃ༑ MavenaGitaLinuxࢳDocker໊ି৯b
+• AI Agent ğඃ༑ Spring AIࢳLangChain4jaCozeaDifyan8n֩AIऎb
+৥
+նચ AI ᇆିௐༀᇹ൭ |Spring Boot / Spring AI / MySQL / PGvector / MCP / Elasticsearch
+ཛଢ૭ඍğႿSpring Boot ა Spring AIđ
+ކࢲRAGaVectorStoreaFunction CallingބMCPഡb
+•Ⴟ Spring AI ChatClient + Advisor߅߶
+Ⴈb
+•Ⴟ RAG + VectorStoreೆ
+ݖRRF
+ބކRerank෬৽ਫ਼ Top10ੱิശ 20%b
+•Ⴟ PGV ector + ElasticsearchҦ੻đᄝ
+EmbeddingӱॖႨྟb
+•Ⴟ F unction Callingௐ
+ြༀҠቔb
+•৫ MCP ServerႿ Elasticsearch໊ა traceIdႿ
+Prometheus ൌགྷ JVMaGCaཌӱaCPUݖSSEༀđᆦӪᄎົ
+༅ Agentஆᅰି৯b
+նௐༀ༢๤ |Spring Boot / Spring Cloud / Redis / Kafka / MySQL / ShardingSphere / Sentinel
+ཛଢ૭ඍğႿSpring Boot ა Spring Cloudଢᛍফa བྷ
+ༀ
+ྟაඔऌ၂ᇁྟb
+•Ⴟ Redis + Luaඔऌ९ཿ࿢৯đЌᅰ
+९թ၂ᇁྟѩх૧ӑછb
+•Ⴟ Kafkaܓڂۚ
+๽๳ି৯b
+•Ⴟ ShardingSphereթԥაҰ࿘ྟିđิശ༢๤
+ཟঔᅚି৯b
+•Ⴟ Sentinel༯
+ྟაॖႨྟb
+ࢲ
+•ି৯b

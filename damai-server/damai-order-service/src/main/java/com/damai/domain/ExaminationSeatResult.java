@@ -1,0 +1,29 @@
+package com.damai.domain;
+
+import com.damai.entity.OrderTicketUserRecord;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+import java.util.List;
+
+/**
+ *
+ * @description: redis和数据对账结果(座位维度) - 以数据库为准
+ * @author: haibaraiii
+ **/
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class ExaminationSeatResult {
+    
+    /**
+     * Redis和数据库匹配的座位数量
+     * */
+    private int matchCount;
+
+    /**
+     * 需要向redis中补充的座位（数据库有但Redis没有）
+     * */
+    private List<OrderTicketUserRecord> needToRedisSeatRecordList;
+}
